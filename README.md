@@ -1,4 +1,4 @@
-# Cybersecurity Enthusiast and Python Tinkerer
+# Cybersecurity Enthusiast and Python Tinkerer 🐍
 😄 Pronouns: He/Him  
 👯 Hit me up for some CTFs!  
 🗺 Edinburgh based  
@@ -8,7 +8,7 @@
 ## Got a Ko-Fi now, making challenges and tools for you! 🧑‍💻
 [Ko-Fi, working to fuel my coffee addiction.](https://ko-fi.com/consilverstone/commissions)
 
-### *All my work (unless specified) is under MIT License, feel free to modify or use what you'd like.* 
+#### *All my work (unless specified) is under MIT License, feel free to modify or use what you'd like.* 
 
 <!--
 **ConSilverstone/consilverstone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
