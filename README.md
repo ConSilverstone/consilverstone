@@ -1,4 +1,14 @@
-## Hi there 👋
+# Cybersecurity Enthusiast and Python Tinkerer
+😄 Pronouns: He/Him
+👯 Hit me up for some CTFs!
+🗺 Edinburgh based
+📫 On LinkedIn [link](https://www.linkedin.com/in/connor-gallagher-217972186/)
+🌐 Working on my website
+
+## Got a Ko-Fi now, making challenges and tools for you! 🧑‍💻
+[link](https://ko-fi.com/consilverstone/commissions)
+
+### *All my work (unless specified) is under MIT License, feel free to modify or use what you'd like.* 
 
 <!--
 **ConSilverstone/consilverstone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
