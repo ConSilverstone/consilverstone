@@ -1,12 +1,12 @@
 # Cybersecurity Enthusiast and Python Tinkerer
-😄 Pronouns: He/Him
-👯 Hit me up for some CTFs!
-🗺 Edinburgh based
-📫 On LinkedIn [link](https://www.linkedin.com/in/connor-gallagher-217972186/)
-🌐 Working on my website
+😄 Pronouns: He/Him  
+👯 Hit me up for some CTFs!  
+🗺 Edinburgh based  
+📫 On [LinkedIn](https://www.linkedin.com/in/connor-gallagher-217972186/)  
+🌐 Working on my website  
 
 ## Got a Ko-Fi now, making challenges and tools for you! 🧑‍💻
-[link](https://ko-fi.com/consilverstone/commissions)
+[Ko-Fi, working to fuel my coffee addiction.](https://ko-fi.com/consilverstone/commissions)
 
 ### *All my work (unless specified) is under MIT License, feel free to modify or use what you'd like.* 
 
