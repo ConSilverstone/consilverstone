@@ -2,7 +2,7 @@
 😄 Pronouns: He/Him  
 👯 Hit me up for some CTFs!  
 🗺 Edinburgh based  
-📫 On [LinkedIn](https://www.linkedin.com/in/connor-gallagher-217972186/)  
+📫 On [LinkedIn](https://www.linkedin.com/in/connorjamesgallagher/)  
 🌐 Working on my website  
 
 ## Got a Ko-Fi now, making challenges and tools for you! 🧑‍💻
